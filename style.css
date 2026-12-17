@@ -296,29 +296,203 @@ main h1{
     font-weight: bold;
 }
 
-@media (max-width: 768px){
-    .logo-banner{
+
+/* TABLETS*/
+
+@media (max-width: 1024px) {
+
+    .conteudo {
+        width: 90%;
+    }
+
+    .logo-banner {
+        height: 400px;
+    }
+
+    .imagem-esquerda img {
+        width: 280px;
+    }
+
+    .albuns-movimento img {
+        width: 210px;
+        height: 210px;
+    }
+
+    .conteudo h2 {
+        font-size: 27px;
+    }
+}
+
+/* CELULARES*/
+
+@media (max-width: 768px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    /* Banner */
+
+    .logo-banner {
         height: 280px;
     }
-    .logo-michael{
+
+    .logo-banner video {
+        object-fit: cover;
+    }
+
+    .logo-michael {
         left: 15px;
     }
-    .logo-michael img{
+
+    .logo-michael img {
+        width: 100px;
+    }
+
+    .video-sombra {
         height: 100px;
     }
-    .nome-michael h1{
-        font-size: 30px;
+
+    /* Nome Michael Jackson */
+
+    .nome-michael {
+        margin: 25px 0 40px;
     }
-    .conteudo{
+
+    .nome-michael h1 {
+        font-size: clamp(25px, 6vw, 35px);
+        letter-spacing: 2px;
+    }
+
+    /* Conteúdo */
+
+    .conteudo {
         width: 92%;
     }
-    .conteudo h2{
+
+    .conteudo h2 {
         font-size: 23px;
+        margin: 45px 0 25px;
     }
-    .conteudo h3{
+
+    .conteudo h3 {
         font-size: 20px;
+        margin: 25px 0 15px;
     }
+
+    .conteudo p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    /* Imagens e textos */
+
+    .imagem-esquerda,
+    .album-direita {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        margin: 35px 0;
+    }
+
+    .imagem-esquerda img {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .album-texto,
+    .texto-thriller {
+        width: 100%;
+        text-align: justify;
+    }
+
+    /* Fotos dos álbuns */
+
+    .fotos-albuns {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .fotos-albuns img {
+        width: 45%;
+        border-radius: 18px;
+    }
+
+    /* Vídeos */
+
     .video-destaque {
         width: 100%;
+        margin: 30px auto;
+    }
+
+    .video-container video {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Carrossel */
+
+    .carrosel {
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .albuns-movimento img {
+        width: 170px;
+        height: 170px;
+    }
+
+    /* Botão */
+
+    .botão-historia button {
+        padding: 18px 25px;
+        font-size: 14px;
+    }
+
+    /* Rodapé */
+
+    footer {
+        margin-top: 60px;
+        padding: 25px 15px;
+    }
+}
+
+/*CELULARES PEQUENOS*/
+
+@media (max-width: 480px) {
+
+    .logo-banner {
+        height: 220px;
+    }
+
+    .nome-michael h1 {
+        font-size: 24px;
+        letter-spacing: 1px;
+    }
+
+    .conteudo h2 {
+        font-size: 20px;
+    }
+
+    .conteudo h3 {
+        font-size: 18px;
+    }
+
+    .conteudo p {
+        font-size: 14px;
+    }
+
+    .fotos-albuns img {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .albuns-movimento img {
+        width: 140px;
+        height: 140px;
+    }
+
+    .botão-historia button {
+        padding: 15px 20px;
     }
 }
