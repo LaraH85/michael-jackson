@@ -1,0 +1,16 @@
+:root{
+    --cores-background: #0E0E10;
+    --cores-base: #63636E;
+    --teste: #C9C9D2;
+    --cores-letras: #F2F2F5;
+    --cor-final: #b60015;
+    --cor-vemelho-escuro: #4e0009;
+    --cor-dourado: #d3af37;
+}
+
+body{
+    background-color: var(--cores-background);
+    color: var(--teste);
+    
+}
+
